@@ -6,6 +6,11 @@ I design the tests and the rules. Claude and Claude Code help me build them. Eve
 
 **Portfolio:** [miriamfrost-meepmeep.github.io](https://miriamfrost-meepmeep.github.io)
 
+## Work results
+
+- **Grew TurboTax revenue share from $48K to about $300K.** Employees saw a TurboTax link with their W-2, on by default unless the client opted out. The job was getting employees to click through.
+- **Helped raise W-2 import success from 73% to 86%.**
+
 ## How I work
 
 1. **Write the answer key first.** Before any AI runs, I decide what right looks like.
@@ -29,3 +34,15 @@ I design the tests and the rules. Claude and Claude Code help me build them. Eve
 ## Working on now
 
 **AI hiring tool review.** A made-up Illinois employer wants an AI resume screener. I'm reviewing one vendor's published bias audit against an 18-question checklist, written before reading the audit.
+
+## Learning
+
+Zero to Agent in 20 Days, Kesha Williams (O'Reilly). Kesha Williams' multi-agent course (LinkedIn Learning).
+
+## Let's talk
+
+I'd like to talk with teams building AI into HR, payroll or benefits, especially teams that test before they ship.
+
+[LinkedIn](https://www.linkedin.com/in/miriam-frost-productmanager) · [Portfolio](https://miriamfrost-meepmeep.github.io)
+
+*Fun fact: lifelong G.I. Joe fan. Team Baroness.*
